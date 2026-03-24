@@ -1,0 +1,11 @@
+Address Changes (Policy)
+
+Before shipment
+- If the order is still processing, we may be able to update the address.
+
+After shipment
+- Once shipped, address changes usually must be handled by the carrier.
+
+What to send
+- Order ID (ORD-xxxxx)
+- The correct address (do not include payment details)

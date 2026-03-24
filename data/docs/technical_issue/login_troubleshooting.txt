@@ -1,0 +1,10 @@
+Login Troubleshooting
+
+If you can't log in
+- Confirm you’re using the correct email/username.
+- Try resetting your password.
+- Clear browser cache or try an incognito window.
+
+If you see a specific error
+- Copy/paste the exact message.
+- Tell us what device/browser you’re using.

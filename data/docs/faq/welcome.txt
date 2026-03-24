@@ -1,0 +1,5 @@
+FAQ
+
+- Support hours: Monday to Friday, 9:00–17:00 local time.
+- You can ask about orders, refunds, and account issues.
+- If you provide an order ID (e.g., ORD-10001) we can look it up.

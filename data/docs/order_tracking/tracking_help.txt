@@ -1,0 +1,5 @@
+Order Tracking Policy
+
+- Tracking numbers can take up to 24 hours to activate after shipment.
+- If tracking shows no updates after 48 hours, contact support with your order ID.
+- Delivery estimates are not guarantees and can change due to carrier delays.

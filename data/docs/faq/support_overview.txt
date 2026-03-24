@@ -1,0 +1,17 @@
+Support Overview
+
+What I can help with
+- Order status & tracking (provide order ID like ORD-10001)
+- Refunds & returns (provide order ID like ORD-10001)
+- Account access & password resets (provide user ID like USR-0001)
+
+Support hours
+- Monday–Friday, 09:00–17:00 local time
+
+Information to share (to speed things up)
+- Order ID (ORD-xxxxx) for order/refund questions
+- User ID (USR-xxxx) for account questions
+- A short description of the issue + what you already tried
+
+Privacy
+- Don’t share full card numbers or passwords.

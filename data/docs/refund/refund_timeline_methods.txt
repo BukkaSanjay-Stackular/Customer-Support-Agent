@@ -1,0 +1,14 @@
+Refund Timeline & Methods
+
+Refund methods
+- Original payment method (card/bank)
+- Store credit (when selected or required)
+
+Timelines
+- After approval, refunds commonly take 3–10 business days to post.
+- Bank processing times vary and are outside our direct control.
+
+Status meanings (high level)
+- requested: we received the request
+- approved: refund authorized and queued
+- paid: sent to the payment provider

@@ -1,0 +1,9 @@
+Security & Privacy
+
+Account safety
+- We will never ask for your password.
+- If you suspect account takeover, change your password and enable any available security features.
+
+Data handling (high-level)
+- We use conversation history only to help resolve your request.
+- For sensitive actions (like account recovery), a human handoff may be required.

@@ -1,0 +1,9 @@
+Account Security & Verification
+
+When we require a human handoff
+- If password reset is blocked or suspicious activity is detected, we may require verification.
+
+What to prepare
+- Your user ID (USR-xxxx)
+- The email on the account
+- Any recent security alerts
